@@ -86,5 +86,6 @@ npm run preview
 - Modify theme colors and shapes in `theme.jsx`.
 
 Screenshot:
-(./image.png)
+![cartoon](./image.png)
+
 
