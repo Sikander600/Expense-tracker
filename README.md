@@ -85,3 +85,6 @@ npm run preview
 - Adjust chart styles or types in `ChartsSection.jsx`.
 - Modify theme colors and shapes in `theme.jsx`.
 
+Screenshot:
+(./image.png)
+
